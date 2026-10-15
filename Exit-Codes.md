@@ -19,4 +19,4 @@ A command's own `--help` names the codes that command uses.
 
 `--json` still uses these process exit codes. The JSON document is on stdout. Warnings and prompts stay on stderr.
 
-The prepare-commit-msg hook is the exception that always exits 0, so a hook failure cannot block a commit. See [Hooks](Hooks.md).
+The prepare-commit-msg hook is the exception that always exits 0, so a hook failure cannot block a commit. See [Hooks](Hooks).

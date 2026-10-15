@@ -37,7 +37,7 @@ Outside a git repository, `init` exits 2.
 intentline install-hooks
 ```
 
-The prepare-commit-msg hook adds an `Intentline-Id` trailer when a record is pending. It never blocks a commit. Details are in [Hooks](Hooks.md).
+The prepare-commit-msg hook adds an `Intentline-Id` trailer when a record is pending. It never blocks a commit. Details are in [Hooks](Hooks).
 
 ## 3. Capture a draft
 
@@ -79,12 +79,12 @@ Intentline-Id: 01a140e8-0625-7520-aa95-3b4867799050
 intentline why src/app.py:1
 ```
 
-The output starts with `DRAFT — not a confirmed reason` and includes the goal. A draft is a claim, not a confirmed fact. A human affirms it later with [Affirm](Affirm.md).
+The output starts with `DRAFT — not a confirmed reason` and includes the goal. A draft is a claim, not a confirmed fact. A human affirms it later with [Affirm](Affirm).
 
 ## Where to go next
 
-- Every field: [Records](Records.md)
-- More ways to capture: [Capture](Capture.md)
-- Find a reason during review: [Recall](Recall.md)
-- Require a record on large changes: [Check](Check.md)
-- Let an agent draft, and only draft: [Coding agents](Agents.md)
+- Every field: [Records](Records)
+- More ways to capture: [Capture](Capture)
+- Find a reason during review: [Recall](Recall)
+- Require a record on large changes: [Check](Check)
+- Let an agent draft, and only draft: [Coding agents](Agents)

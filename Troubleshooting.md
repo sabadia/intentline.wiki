@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Match the message, then the exit code. `intentline <command> --help` names the codes for that command. The full table is [Exit codes](Exit-Codes.md).
+Match the message, then the exit code. `intentline <command> --help` names the codes for that command. The full table is [Exit codes](Exit-Codes).
 
 ## `intentline: not found` or exit 127
 
@@ -70,7 +70,7 @@ git commit -m "chore: record why"
 
 ## Exit 8, affirm refused
 
-You are not on a terminal, or an agent tried to affirm. Affirm from your own terminal. See [Affirm](Affirm.md). Do not pass `--i-am-human` from an agent.
+You are not on a terminal, or an agent tried to affirm. Affirm from your own terminal. See [Affirm](Affirm). Do not pass `--i-am-human` from an agent.
 
 ## Exit 9, unknown id
 
@@ -86,7 +86,7 @@ intentline link <id>
 git commit --amend
 ```
 
-Use `--amend` only when [Linking commits](Linking.md) says amend is safe. Otherwise make a new commit.
+Use `--amend` only when [Linking commits](Linking) says amend is safe. Otherwise make a new commit.
 
 ## `why` finds nothing for a line you just changed
 

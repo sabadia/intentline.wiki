@@ -8,7 +8,7 @@
 intentline check
 ```
 
-Intentline counts added plus deleted lines in the staged diff. Files matched by `check.ignore` are left out (lockfiles, `.intentline/**`, and generated files, unless you change [Configuration](Configuration.md)).
+Intentline counts added plus deleted lines in the staged diff. Files matched by `check.ignore` are left out (lockfiles, `.intentline/**`, and generated files, unless you change [Configuration](Configuration)).
 
 | Result | What you see | Exit |
 |---|---|---|
@@ -45,7 +45,7 @@ The document includes `ok`, `verdict`, `scope`, `changed_lines`, `min_lines`, `f
 
 ## As a hook
 
-The optional pre-commit hook runs this command on the staged diff and blocks the commit only when the verdict is "needs a record." See [Hooks](Hooks.md).
+The optional pre-commit hook runs this command on the staged diff and blocks the commit only when the verdict is "needs a record." See [Hooks](Hooks).
 
 `git commit --no-verify` skips that hook.
 

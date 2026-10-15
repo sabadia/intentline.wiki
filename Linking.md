@@ -68,4 +68,4 @@ A trailer without the YAML file still names an id. `intentline why` then warns t
 
 `--json` prints `id`, `pending`, `amended`, `already_linked`, and `replaced_pending`.
 
-Install the hook with [Hooks](Hooks.md) before you rely on the trailer.
+Install the hook with [Hooks](Hooks) before you rely on the trailer.

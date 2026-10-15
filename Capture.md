@@ -1,6 +1,6 @@
 # Capture
 
-`intentline capture` writes a draft. It does not affirm unless you pass `--affirm`, and that path has the same human gate as [Affirm](Affirm.md).
+`intentline capture` writes a draft. It does not affirm unless you pass `--affirm`, and that path has the same human gate as [Affirm](Affirm).
 
 Anything you do not pass stays empty. Intentline does not invent rejected alternatives, assumptions, or a falsifier.
 
@@ -87,4 +87,4 @@ The last write wins. The ids do not collide.
 | 6 | The repository schema is newer than this Intentline. |
 | 8 | `--affirm` was refused because this is not a human at a terminal. |
 
-Next: [Linking commits](Linking.md).
+Next: [Linking commits](Linking).

@@ -91,7 +91,7 @@ Prompt: `intentline-review`.
 
 There is no affirm tool.
 
-Where the JSON goes: [Claude Code](Claude-Code.md) and [other agents](Other-Agents.md).
+Where the JSON goes: [Claude Code](Claude-Code) and [other agents](Other-Agents).
 
 ## Errors
 

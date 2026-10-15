@@ -13,7 +13,7 @@ The filename is the id, with hyphens, plus `.yml`. Encoding is UTF-8.
 | `draft` | A claim. An agent may write one. Queries label it `DRAFT — not a confirmed reason`. |
 | `affirmed` | A human confirmed the reason. Queries label it `AFFIRMED`. |
 
-Only a human may affirm. See [Affirm](Affirm.md).
+Only a human may affirm. See [Affirm](Affirm).
 
 ## Example
 

@@ -29,7 +29,7 @@ The recall and capture commands do not need MCP. Install the extra only if a cod
 uv tool install 'intentline[mcp]'
 ```
 
-That adds the `intentline-mcp` command. See [Coding agents](Agents.md).
+That adds the `intentline-mcp` command. See [Coding agents](Agents).
 
 ## Upgrade
 
